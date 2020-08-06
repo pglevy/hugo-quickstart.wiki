@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/pglevy/hugo-quickstart/wiki)
   - [Case Studies](https://github.com/pglevy/hugo-quickstart/wiki/Case-Studies)
     - Case 1
     - Case 2
