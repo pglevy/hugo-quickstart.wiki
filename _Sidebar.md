@@ -1,5 +1,5 @@
 - Home
-  - Case Studies
+  - [Case Studies](https://github.com/pglevy/hugo-quickstart/wiki/Case-Studies)
     - Case 1
     - Case 2
   - Contract Vehicles
